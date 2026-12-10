@@ -25,7 +25,9 @@ Built with plain Node.js, with no frameworks and no external dependencies, focus
 
 ```
 pr-analyzer/
-├── index.js
+├── .gitignore       # ignores node_modules/ and .env
+├── index.js         # CLI entry point and all the logic
+├── package.json     # project metadata (ES modules enabled)
 └── README.md
 ```
 
@@ -50,7 +52,7 @@ node -v
 
 ## Running locally
 
-No build tool or `npm install` is needed.
+The project has no dependencies, so `npm install` is not needed.
 
 ```bash
 git clone https://github.com/rafaelcarvalho-dev/pr-analyzer.git
@@ -98,14 +100,15 @@ feat: add pull request analysis rules
 
 - JavaScript
 - Node.js
+- npm
 - GitHub REST API
 - Git and GitHub
 
 ## Next steps
 
-- Receive PR events through a GitHub webhook
-- Send the PR diff to an AI API to get a summary and suggestions
-- Show the results live in a browser dashboard over WebSocket
+- Split the code into modules using `import` and `export`
+- Read the files modified in the PR (`/files` endpoint)
+- Add `.env` support (for example, to store a GitHub token)
 
 ## Author
 
