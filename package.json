@@ -1,0 +1,21 @@
+{
+    "name": "pr-analyzer",
+    "version": "1.0.0",
+    "description": "CLI that fetches a GitHub Pull Request through the REST API and checks it against simple review rules (short title, missing description, too many changed lines). Plain Node.js, no dependencies.",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/rafaelcarvalho-dev/pr-analyzer.git"
+    },
+    "keywords": [],
+    "author": "Rafael Carvalho",
+    "license": "ISC",
+    "type": "module",
+    "bugs": {
+        "url": "https://github.com/rafaelcarvalho-dev/pr-analyzer/issues"
+    },
+    "homepage": "https://github.com/rafaelcarvalho-dev/pr-analyzer#readme"
+}
