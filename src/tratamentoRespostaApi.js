@@ -1,4 +1,4 @@
-/* funcao recebe o status da resposta do fetch e usa 
+/* funcao recebe o status de resposta da requisicao e usa 
 para retornar mensagens personalizadas de acordo com a 
 natureza do erro */
 export const tratarStatusCode = (status) => {
