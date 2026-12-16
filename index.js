@@ -15,15 +15,15 @@ const entradas = () => {
 };
 
 /* funcao cerebro de toda a aplicacao, tem a responsabilidade de
-executar todas as funcoes acima dela */
+executar todas as funcoes e tratar qualquer erro de requisicao */
 const main = async () => {
     try {
         const dados = entradas();
         tratarEntradas(dados);
         const busca = await buscarDados(dados);
-        const prLimpo = limparDados(busca);
-        const alertas = avaliarPR(prLimpo);
-        exibirRelatorio(prLimpo, alertas);
+        const listaInfoPR = limparDados(busca);
+        const alertas = avaliarPR(listaInfoPR);
+        exibirRelatorio(listaInfoPR, alertas);
     } catch (error) {
         console.error(error.message);
     }
