@@ -6,6 +6,8 @@ A command-line tool that fetches a GitHub Pull Request through the REST API and 
 
 Built with plain Node.js, with no frameworks and no external dependencies, focusing on consuming a REST API with the Fetch API, error handling, and small modules with a single responsibility.
 
+![PR Analyzer report](docs/screenshots/report.png)
+
 ## What's inside
 
 - A CLI that receives the repository owner, the repository name, and the PR number
@@ -97,28 +99,10 @@ node index.js octocat Hello-World 1
 
 ## Example output
 
-Output for a PR that has a short title, no description, more than 300 changed lines, and a requested reviewer who has not answered yet (the report messages are currently printed in Portuguese):
+The screenshot above is a real run against a public pull request (the report messages are currently printed in Portuguese):
 
-```
-PR de: dev_carvalho | Titulo: fix | Linhas: 460
-
-Problemas encontrados (4):
-
-- Titulo muito pequeno
-- PR nao possui descricao ou esta vazia
-- PR recebeu a classificacao de tamanho XL (extra large)
-- Requisicao de revisao de PR enviada à maria-dev / ainda sem resposta
-
-Informacoes adicionais (3):
-
-- Arquivos criados (1):
-Novo arquivo criado (+120)
-
-- Arquivos removidos (1):
-Arquivo removido (-80)
-
-- Arquivos modificados (1):
-Crescimento relevante de codigo (+260/-0)
+```bash
+node index.js meta facebook-ios-sdk 4001
 ```
 
 When nothing is wrong, the report shows `Nenhum problema encontrado! PR pronto para revisao`.
@@ -150,6 +134,10 @@ feat: add pull request analysis rules
 - Add `.env` support to store a GitHub token and raise the rate limit
 - Translate the report messages to English
 - Handle pagination for PRs with many files and reviews
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ## Author
 
